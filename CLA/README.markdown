@@ -8,8 +8,8 @@ There are two versions:
    * **Individual CLA**: For individuals acting on their own behalf, i.e. not
      being backed by any company or government, and not making their
      contributions potentially under the effect of any contracts, agreements or
-     laws that could cause their employeer (or any other entities) claim
-     any rights on their contribution.
+     laws that could allow their employer (or any other entity) to claim
+     any rights over their contribution.
    * **Corporate CLA**: For corporate entities allowing some of their employees
      to contribute to Thymeleaf on the entity's behalf.
 
@@ -25,7 +25,7 @@ The Thymeleaf Individual Contributor License Agreement can be signed online
 on GitHub when performing a pull request. A CLA Assistant will require you
 to sign the CLA on your first contribution, or again when the CLA is modified.
 
-However, if you prefer to send a signed document, you download the
+However, if you prefer to send a signed document, you can download the
 `THYMELEAF_CLA_INDIVIDUAL.pdf` file from this folder ([direct link][individual-cla])
 and follow the instructions below on how to sign and send this PDF.
 
@@ -62,12 +62,11 @@ option that will appear in your toolbar while in _Fill & Sign_ mode:
 ![Sign](https://github.com/thymeleaf/thymeleaf-org/blob/main/misc/pdf_cla_images/pdf_sign.png)
 
 Once done, save the file (note this will disable any further edits) and send
-it via email to [the project leads][thymeleaf-team].
+it via email to [admin@thymeleaf.org](mailto:admin@thymeleaf.org).
 
 **Alternatively** you can also print the filled form and then scan it.
 
 
 
-[thymeleaf-team]: https://www.thymeleaf.org/team.html
-[individual-cla]: https://github.com/thymeleaf/thymeleaf-org/blob/ICLA_20210207/CLA/THYMELEAF_CLA_CORPORATE.pdf
+[individual-cla]: https://github.com/thymeleaf/thymeleaf-org/blob/ICLA_20210207/CLA/THYMELEAF_CLA_INDIVIDUAL.pdf
 [corporate-cla]: https://github.com/thymeleaf/thymeleaf-org/blob/CCLA_20210207/CLA/THYMELEAF_CLA_CORPORATE.pdf
