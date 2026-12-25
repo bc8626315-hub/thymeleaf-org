@@ -1,5 +1,5 @@
 
-# Thymeleaf Organizational Repository
+# Thymeleaf Organizational
 
 This repository contains artifacts of an organizational nature, such as:
 
